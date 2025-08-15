@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.pt
+*.h5
+*.pkl
+*.onnx
+*.engine
+data/
+runs/
+yolo_data/images/
+yolo_data/labels/
+kaggle.json
